@@ -1,0 +1,16 @@
+sale_id,sale_date,product,category,region,quantity,unit_price
+1001,2024-01-05,Wireless Mouse,Electronics,north,3,29.99
+1002,2024-01-06,Standing Desk,Furniture,south,1,349.00
+1003,2024-01-07,USB-C Hub,Electronics,east,5,49.99
+1004,2024-01-08,Office Chair,Furniture,west,2,189.00
+1005,2024-01-09,Mechanical Keyboard,Electronics,north,2,89.99
+1006,2024-01-10,Monitor Stand,Furniture,south,4,34.99
+1007,2024-01-11,Webcam,Electronics,east,3,79.99
+1008,2024-01-12,Desk Lamp,Furniture,west,6,24.99
+1009,2024-01-13,Laptop Stand,Electronics,north,2,59.99
+1010,2024-01-14,Whiteboard,Furniture,south,1,129.00
+1011,2024-02-01,Wireless Mouse,Electronics,east,4,29.99
+1012,2024-02-03,Ergonomic Chair,Furniture,west,1,299.00
+1013,2024-02-05,USB-C Hub,Electronics,north,6,49.99
+1014,2024-02-07,Standing Desk,Furniture,south,2,349.00
+1015,2024-02-09,Webcam,Electronics,east,1,79.99
